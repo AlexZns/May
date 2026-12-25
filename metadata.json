@@ -1,0 +1,6 @@
+{
+  "name": "MAY",
+  "description": "Compañera de conversación con inteligencia artificial, memoria autorizada, adaptación emocional y enfoque en la privacidad.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
